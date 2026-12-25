@@ -1,0 +1,7 @@
+{
+  "name": "unenbat-todo",
+  "account_id": "443e287f504a7a5e3157e2e63a6e98c3",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": { "directory": "out", "not_found_handling": "404-page" }
+}
